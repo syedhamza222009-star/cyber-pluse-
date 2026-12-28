@@ -1,0 +1,15 @@
+{
+  "notice": "All records are simulated educational examples.",
+  "threats": [
+    {
+      "name": "Suspicious Login Burst",
+      "severity": "Critical",
+      "risk": 96
+    },
+    {
+      "name": "Unusual DNS Query",
+      "severity": "High",
+      "risk": 78
+    }
+  ]
+}
